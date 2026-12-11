@@ -1,0 +1,34 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / Extensions / Web Apps
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Scraped Private Data & Generated Reports (never commit user/client data)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*_voc_report.html
+*_voc_report.md
+clean_reviews.json
+prep_stats.json
+tagged_reviews.json
+aggregated_metrics.json
+report_data.json
+product_thumb.*
