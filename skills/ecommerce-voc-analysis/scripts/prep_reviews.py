@@ -298,10 +298,15 @@ def main() -> None:
         "sales": external_meta.get("sales"),
         "price": external_meta.get("price"),
         "stock": external_meta.get("stock"),
+        "sku_count_live": external_meta.get("sku_count_live"),
         "page_total_reviews": external_meta.get("page_total_reviews"),
         "page_rating": external_meta.get("page_rating"),
         "page_pos_rate": external_meta.get("page_pos_rate"),
         "page_neg_rate": external_meta.get("page_neg_rate"),
+        "page_star_distribution": external_meta.get("page_star_distribution"),
+        "shop_sales": external_meta.get("shop_sales"),
+        "shop_reviews": external_meta.get("shop_reviews"),
+        "shop_product_count": external_meta.get("shop_product_count"),
     }
 
     prep_stats = {

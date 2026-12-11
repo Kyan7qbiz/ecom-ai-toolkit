@@ -34,9 +34,15 @@ python "<SKILL_DIR>/scripts/prep_reviews.py" --input "<reviews.csv>" --out-dir "
 ### Step 2: Obtain Product Thumbnail & Basic Page Metadata (When URL Is Present)
 
 Check `prep_stats.json` → `product.image` and `product.url`:
-- If `product.image` is already present in CSV or `--meta`, use it.
-- If `product.image` is empty and `product.url` is provided (e.g., TikTok Shop / Amazon / Shopify PDP), retrieve the primary product image (`og:image` or hero `<img>` URL) and any visible basic page metrics (price, shop name, total rating/reviews, sold count) — **never bypass CAPTCHAs or login walls**; if blocked, skip gracefully.
-- Download the thumbnail to `<work_dir>/product_thumb.<ext>` and pass its local path in `product.image_local` (alongside `product.image_url`) so `render_reports.py` embeds it as a base64 data URI inside the standalone HTML (preventing signed CDN URLs from expiring).
+- If `product.image` and operational metadata are already provided via CSV or `--meta`, reuse them.
+- Otherwise, when `product.url` is present (TikTok Shop, Shopify, Amazon, etc.), run [fetch_pdp_meta.py](./scripts/fetch_pdp_meta.py) instead of writing ad-hoc regex parsers:
+
+```bash
+python "<SKILL_DIR>/scripts/fetch_pdp_meta.py" --prep "<work_dir>/prep_stats.json" --out-dir "<work_dir>"
+```
+
+- `fetch_pdp_meta.py` parses structured SSR JSON (`__MODERN_ROUTER_DATA__` on TikTok Shop, JSON-LD/OpenGraph on generic PDPs), strictly separates **product-level** (`sales`, `page_total_reviews`, `page_star_distribution`, `price`, `stock`) from **shop-level** (`shop_sales`, `shop_reviews`), downloads `<work_dir>/product_thumb.<ext>` for offline base64 embedding, and skips gracefully if gated by a CAPTCHA or login wall (**never bypass CAPTCHAs or login walls**).
+- After `product_meta.json` is written with `"status": "ok"`, re-run Step 1 with `--meta "<work_dir>/product_meta.json"` so `prep_stats.json` incorporates all verified live PDP metrics.
 
 ### Step 3: Fixed Tag Taxonomy & Per-Review Tagging
 
