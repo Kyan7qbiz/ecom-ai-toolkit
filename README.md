@@ -12,7 +12,8 @@ A curated personal workshop for **AI Agent Skills**, **Browser Extensions**, **S
 .
 ├── skills/                     # AI Agent Skills (Antigravity / Claude Code / Cursor / Codex)
 │   ├── ecommerce-voc-analysis/ # Decision-grade E-Commerce VOC Review Analysis (HTML + Markdown)
-│   └── tk-ugc-creator/         # Western TikTok Shop Real-Human UGC Creator Persona & Photo Sheets
+│   ├── tk-ugc-creator/         # Western TikTok Shop Real-Human UGC Creator Persona & Photo Sheets
+│   └── shopify-brick-seo-title/# Shopify Alt-Brick SEO Title Optimizer, IP Desensitizer & 100-Pt Scorer
 ├── extensions/                 # Browser Extensions (Chrome / Edge / Firefox)
 ├── apps/                       # Standalone Desktop & Web Applications
 └── tools/                      # CLI Utilities, Scrapers & Automation Scripts
@@ -20,7 +21,7 @@ A curated personal workshop for **AI Agent Skills**, **Browser Extensions**, **S
 
 | Category | Directory | Purpose | Status |
 | :--- | :--- | :--- | :---: |
-| **Agent Skills** | [`skills/`](./skills/README.md) | Modular `SKILL.md` workflows & scripts for AI coding agents | Active (2) |
+| **Agent Skills** | [`skills/`](./skills/README.md) | Modular `SKILL.md` workflows & scripts for AI coding agents | Active (3) |
 | **Browser Extensions** | [`extensions/`](./extensions/README.md) | Chrome / Edge productivity & e-commerce helper extensions | Planned |
 | **Applications** | [`apps/`](./apps/README.md) | Standalone web / desktop software projects | Planned |
 | **CLI & Scripts** | [`tools/`](./tools/README.md) | Lightweight Python / Node automation utilities | Planned |
@@ -57,6 +58,16 @@ An end-to-end persona and real-life photographic asset workshop for **Western Ti
 - **Commercial Persona & Lived-In Bio**: Generates realistic Western identity, non-formulaic lived-in TikTok Bio, hobbies, product-selection DNA (niche, buying motivations, blacklist), and voice/delivery traits ready for downstream video & TTS tools.
 - **Dual-Coordinate Anti-Mirror Anchor System**: Explicitly locks asymmetric facial features, earrings, wristwatches, rings, and dominant product-holding hand in both anatomical and front-view coordinates to prevent left/right mirror flips across photos and talking-head videos.
 - **Prompt-First Markdown Delivery**: Outputs a single self-contained `<handle>_profile.md` containing the full creator dossier plus ready-to-copy bilingual prompts for all visual stages (no automatic image generation unless explicitly requested).
+
+### 3. `shopify-brick-seo-title` (AI Agent Skill)
+> Path: [`skills/shopify-brick-seo-title/`](./skills/shopify-brick-seo-title/SKILL.md)
+
+Optimizes, IP-desensitizes, enriches, and **deterministically scores (0–100)** Shopify building-block / alt-brick CSV catalogs (`native Shopify CSV` or `Matrixify`) — fusing rules from [`AgriciDaniel/claude-seo`](https://github.com/AgriciDaniel/claude-seo) (`seo-shopify`, `seo-ecommerce`, `seo-page`) with real alt-brick DTC conventions.
+
+- **Exact `Brand + Official Model + Name + Category SEO Keyword | PCS` Formula**: Extracts true `Brand`, `Model Number`, and `Brick Count` from `Body (HTML)` instead of prefixed internal SKUs, strips wasteful `The ` prefixes, and prevents duplicate words and cannibalization.
+- **100-Point BEFORE vs AFTER Scoring Engine**: Scores 7 deterministic dimensions (core structure, search keywords, specs, SERP length heuristics, uniqueness, cleanliness, trademark compliance) and exports a multi-sheet Excel QA report.
+- **IP Desensitization & Residual 301 Audit**: Optional `--desensitize-ip` replaces unlicensed automotive/entertainment/`F1`/`Technic` terms with safe descriptive wording, and audits `Handle`, `Tags`, `Body (HTML)`, and `Image Alt Text` with ready-to-use 301 redirect suggestions.
+- **Optional P0 Content Enrichment**: Companion `enrich_p0_seo.py` fills unique `SEO Description` (125–158 chars) and 200+ word structured `Body (HTML)` (`<h2>`, spec table, display/gifting context, FAQ) without breaking `Handle`, variants, prices, or image rows.
 
 ---
 
