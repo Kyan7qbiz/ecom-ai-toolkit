@@ -52,11 +52,12 @@ npx skills add Kyan7qbiz/ecom-ai-toolkit
 ### 2. `tk-ugc-creator` (AI Agent Skill)
 > Path: [`skills/tk-ugc-creator/`](./skills/tk-ugc-creator/SKILL.md)
 
-An end-to-end persona and real-life photographic asset workshop for **Western TikTok Shop / UGC real-human creators**, built around four core templates: **Creator Profile (`.md`) → Natural-Light Headshot → Persona-Matched Real-Life Full-Body Photo → Pure-White 16:9 Editorial Identity Board (Turnaround + Living Poses + Details)**.
+An end-to-end persona and real-life photographic asset workshop for **Western TikTok Shop / UGC real-human creators**, built around four core templates (standalone full-body photo removed): **Creator Profile (`.md`) → Natural-Light Headshot → Pure-White 16:9 Full-Body Turnaround Identity Board → Visual Try-On / Post-Wear Slimming Photo (optional per SKU/colorway)**.
 
 - **Authentic Real-Human SOOC Realism**: Strictly locks natural daylight and everyday smartphone/35mm unretouched photography — eliminating anime/comic, video-game/3D CGI, photo-studio softbox, and plastic AI-retouched aesthetics.
 - **Commercial Persona & Lived-In Bio**: Generates realistic Western identity, non-formulaic lived-in TikTok Bio, hobbies, product-selection DNA (niche, buying motivations, blacklist), and voice/delivery traits ready for downstream video & TTS tools.
 - **Dual-Coordinate Anti-Mirror Anchor System**: Explicitly locks asymmetric facial features, earrings, wristwatches, rings, and dominant product-holding hand in both anatomical and front-view coordinates to prevent left/right mirror flips across photos and talking-head videos.
+- **Visual Try-On Module (`03_tryon_<SKU>_<color>`)**: Adds an optional 9:16 single-frame candid home try-on photo template (no Before/After split screen, targeted waist compression while preserving natural arms/face/thighs, 1:1 garment cut lock) with naming natively aligned to Vidoom's one-click smart importer.
 - **Prompt-First Markdown Delivery**: Outputs a single self-contained `<handle>_profile.md` containing the full creator dossier plus ready-to-copy bilingual prompts for all visual stages (no automatic image generation unless explicitly requested).
 
 ### 3. `shopify-brick-seo-title` (AI Agent Skill)
